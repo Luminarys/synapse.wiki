@@ -5,3 +5,16 @@ A number of third party packages are available for installing Synapse.
 Install [synapse-bt-git](https://aur.archlinux.org/packages/synapse-bt-git) from the AUR.
 
 Maintainer: Drew DeVault <sir@cmpwn.com>
+
+## Debian Linux (Stretch, amd64)
+
+Install synapse-bt from https://bintray.com/hummer12007/rustydebs
+
+Commands
+```
+sudo apt-get install dirmngr # for importing GPG keys into apt
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 379CE192D401AB61 # import public keys
+echo "deb https://dl.bintray.com/hummer12007/rustydebs stretch main" | sudo tee -a /etc/apt/sources.list
+sudo apt-get update
+sudo apt-get install synapse-bt
+```
