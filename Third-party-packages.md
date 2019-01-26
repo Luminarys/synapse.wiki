@@ -18,3 +18,7 @@ echo "deb https://dl.bintray.com/hummer12007/rustydebs stretch main" | sudo tee 
 sudo apt-get update
 sudo apt-get install synapse-bt
 ```
+
+## NixOS
+Synapse is available on Nixos through Nixpkgs.
+You can either put 'synapse-bt' into the sytem packages in your configuration.nix, or you can install it with the ``` nix-env -iA nixos.synapse-bt ``` command.
