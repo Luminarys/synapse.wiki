@@ -22,11 +22,3 @@ sudo apt-get install synapse-bt
 ## NixOS
 Synapse is available on Nixos through Nixpkgs.
 You can either put 'synapse-bt' into the sytem packages in your configuration.nix, or you can install it with the ``` nix-env -iA nixos.synapse-bt ``` command.
-
-## Void Linux
-
-Install [synapse](https://github.com/void-linux/void-packages/tree/master/srcpkgs/synapse) using xbps.
-
-```bash
-sudo xbps-install -S synapse
-```
